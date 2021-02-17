@@ -6,4 +6,4 @@ tbd
 
 ## Idea list
 
-* [[Google Summer of Code 2021 ideas]]
+* [Google Summer of Code 2021 idea list](https://github.com/znuny/Znuny/wiki/Google-Summer-of-Code-2021---ideas)
