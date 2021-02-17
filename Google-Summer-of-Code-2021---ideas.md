@@ -26,9 +26,18 @@ Table of Contents
 
 **Other ideas?**
 
+Just create an issue and mark it as "Question".
+
 <a name="Mentors"/>
 
 ### Mentors:
+
+| name | Mentor Years | Experience
+|-----|----|-----|
+[Johannes Nickel ](https://github.com/hanneshal)| - | Consultant / DEV
+[Jens Pfeifer ](https://github.com/jepf) | - | DEV
+[Denny Korsukéwitz](https://github.com/dennykorsukewitz)| - | DEV
+[Roy Kaldung](https://github.com/rkaldung)| - | Consultant / DEV
 
 <a name="Ideas"/>
 
@@ -60,8 +69,8 @@ expressions to be used in the text fields of the filter section.
 
 **Mentors:**
 
-- Johannes Nickel @hanneshal
-- Jens Pfeifer @jepf
+- Johannes Nickel [@hanneshal](https://github.com/hanneshal)
+- Jens Pfeifer [@jepf](https://github.com/jepf)
 
 <a name="Idea2"/>
 
@@ -87,8 +96,8 @@ We would like see a solution, where it is possible to explicitly check for empty
 
 **Mentors:**
 
-- Johannes Nickel @hanneshal
-- Jens Pfeifer @jepf
+- Johannes Nickel [@hanneshal](https://github.com/hanneshal)
+- Jens Pfeifer [@jepf](https://github.com/jepf)
 
 <a name="Idea3"/>
 
@@ -112,8 +121,8 @@ if a ticket "does not have" a specific value.
 
 **Mentors:**
 
-- Johannes Nickel @hanneshal
-- Jens Pfeifer @jepf
+- Johannes Nickel [@hanneshal](https://github.com/hanneshal)
+- Jens Pfeifer [@jepf](https://github.com/jepf)
 
 <a name="Idea4"/>
 
@@ -141,9 +150,9 @@ which then get autocompleted to a text snippet.
 
 **Mentors:**
 
-- Roy Kalund @rkaldung
-- Johannes Nickel @hanneshal
-- Jens Pfeifer @jepf
+- Roy Kalund [@rkaldung](https://github.com/rkaldung)
+- Johannes Nickel [@hanneshal](https://github.com/hanneshal)
+- Jens Pfeifer [@jepf](https://github.com/jepf)
 
 <a name="Idea5"/>
 
@@ -169,6 +178,6 @@ A user should be able to select a date and time and mark the mail for timed deli
 
 **Mentors:**
 
-- Roy Kalund @rkaldung
-- Johannes Nickel @hanneshal
-- Denny Korsukéwitz @dennykorsukewitz
+- Roy Kalund [@rkaldung](https://github.com/rkaldung)
+- Johannes Nickel [@hanneshal](https://github.com/hanneshal)
+- Denny Korsukéwitz [@dennykorsukewitz](https://github.com/dennykorsukewitz)
