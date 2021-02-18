@@ -14,7 +14,7 @@ Table of Contents
 
 <a name="Idealist"/>
 
-# Table of ideads
+# Table of ideas
 
 | # | Title | Description | Link |
 |---|-----|-----|-----|
