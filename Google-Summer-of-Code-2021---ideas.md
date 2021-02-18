@@ -23,6 +23,7 @@ Table of Contents
 |3|Improve Ticket-Notification to support negations|Modify|[Link](#Idea3)|
 |4|Add inline text modules|Design & Implement|[Link](#Idea4)|
 |5|"Send later" for tickets|Design & Implement|[Link](#Idea5)|
+|6|Improved/up-to-date fulltext search for tickets (including attachments), faq entries, config items|Design & Implement|[Link](#Idea6)|
 
 **Other ideas?**
 
