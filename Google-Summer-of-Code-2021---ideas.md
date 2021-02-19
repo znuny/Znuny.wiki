@@ -26,6 +26,7 @@ Znuny is a service desk which is based on OTRS 6 ((Community Edition)). It (curr
 |4|Support for inline text modules|Design & Implement|[Link](#Idea4)|
 |5|Plannable dates for sending emails for tickets|Design & Implement|[Link](#Idea5)|
 |6|Improved/up-to-date full-text search for tickets (including attachments), FAQ entries and config items|Design & Implement|[Link](#Idea6)|
+|7|Refactoring of JavaScript code|Design & Implement|[Link](#Idea7)|
 
 **Other ideas?**
 
@@ -141,7 +142,7 @@ In the Znuny service desk we use CKEditor to create richtext content for emails,
 
 **Mentors:**
 
-- Roy Kalund [@rkaldung](https://github.com/rkaldung)
+- Roy Kaldung [@rkaldung](https://github.com/rkaldung)
 - Johannes Nickel [@hanneshal](https://github.com/hanneshal)
 - Jens Pfeifer [@jepf](https://github.com/jepf)
 
@@ -167,6 +168,56 @@ In the Znuny service desk we send a lot of emails. Sometimes a user would like t
 
 **Mentors:**
 
-- Roy Kalund [@rkaldung](https://github.com/rkaldung)
+- Roy Kaldung [@rkaldung](https://github.com/rkaldung)
 - Johannes Nickel [@hanneshal](https://github.com/hanneshal)
 - Denny Korsukéwitz [@dennykorsukewitz](https://github.com/dennykorsukewitz)
+
+<a name="Idea6"/>
+
+## Details for idea 6
+
+Improved/up-to-date full-text search for tickets (including attachments), FAQ entries and config items
+
+**Description:**  
+TODO
+
+**Prerequisite:**
+- Perl knowledge
+
+**Nice to have:** 
+- Znuny or OTRS knowledge
+
+**Difficulty:**
+- medium
+
+**Mentors:**
+
+- Roy Kaldung [@rkaldung](https://github.com/rkaldung)
+- Johannes Nickel [@hanneshal](https://github.com/hanneshal)
+- Denny Korsukéwitz [@dennykorsukewitz](https://github.com/dennykorsukewitz)
+
+<a name="Idea7"/>
+
+## Details for idea 7
+
+Refactoring of JavaScript code
+
+**Description:**
+
+The JavaScript code in Znuny is very old and should be brought up to today's standards. Znuny uses its own JavaScript "framework", so keep in mind that a refactoring might not be possible by integrating a popular JavaScript framework or library.
+
+**Prerequisite:**
+- JavaScript knowledge
+- HTML knowledge
+
+**Nice to have:** 
+- Znuny or OTRS knowledge
+
+**Difficulty:**
+- medium
+
+**Mentors:**
+
+- Johannes Nickel [@hanneshal](https://github.com/hanneshal)
+- Denny Korsukéwitz [@dennykorsukewitz](https://github.com/dennykorsukewitz)
+- Jens Pfeifer [@jepf](https://github.com/jepf)
