@@ -13,3 +13,5 @@ For ITSM replace the URL in the SysConfig Package::RepositoryList with (whatever
 - https://download.znuny.org/releases/itsm/packages5/
 - https://download.znuny.org/releases/itsm/bundle5/
 
+Note:
+A modified default will be available from version 6.0.33
