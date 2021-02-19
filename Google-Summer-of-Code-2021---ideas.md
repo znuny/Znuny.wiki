@@ -4,26 +4,28 @@
 Table of Contents
 =================
 
-* [Znuny's Ideas for 2021](#idealist)
-* [Idea Details](#idealist)
-* [Mentors](#mentors)
+* [Znuny's Ideas for 2021](#Idealist)
+* [Details for Ideas](#Ideas)
+* [Mentors](#Mentors)
 
 <a name="Intro"/>
 
 # Introduction
 
+Znuny is a service desk which is based on OTRS 6 ((Community Edition)). It (currently) is 100% compatible with OTRS 6.
+
 <a name="Idealist"/>
 
-# Table of ideas
+# Znuny's Ideas for 2021
 
 | # | Title | Description | Link |
 |---|-----|-----|-----|
-|1|Improve Generic Agent Filter to support RegEx|Modify|[Link](#Idea1)|
-|2|Improve Generic Agent Filter to support empty values|Modify|[Link](#Idea2)|
-|3|Improve Ticket-Notification to support negations|Modify|[Link](#Idea3)|
-|4|Add inline text modules|Design & Implement|[Link](#Idea4)|
-|5|"Send later" for tickets|Design & Implement|[Link](#Idea5)|
-|6|Improved/up-to-date fulltext search for tickets (including attachments), faq entries, config items|Design & Implement|[Link](#Idea6)|
+|1|Support for regular expressions in Generic Agent filters|Modify|[Link](#Idea1)|
+|2|Support for empty values in Generic Agent filters|Modify|[Link](#Idea2)|
+|3|Support for negations in conditions for ticket notifications|Modify|[Link](#Idea3)|
+|4|Support for inline text modules|Design & Implement|[Link](#Idea4)|
+|5|Plannable dates for sending emails for tickets|Design & Implement|[Link](#Idea5)|
+|6|Improved/up-to-date full-text search for tickets (including attachments), FAQ entries and config items|Design & Implement|[Link](#Idea6)|
 
 **Other ideas?**
 
@@ -35,35 +37,30 @@ Just create an issue and mark it as "Question".
 
 | name | Mentor Years | Experience
 |-----|----|-----|
-[Johannes Nickel ](https://github.com/hanneshal)| - | Consultant / DEV
-[Jens Pfeifer ](https://github.com/jepf) | - | DEV
-[Denny Korsukéwitz](https://github.com/dennykorsukewitz)| - | DEV
-[Roy Kaldung](https://github.com/rkaldung)| - | Consultant / DEV
+[Johannes Nickel ](https://github.com/hanneshal)| - | Consultant/Dev
+[Jens Pfeifer ](https://github.com/jepf) | - | Dev
+[Denny Korsukéwitz](https://github.com/dennykorsukewitz)| - | Dev
+[Roy Kaldung](https://github.com/rkaldung)| - | Consultant/Dev
 
 <a name="Ideas"/>
 
-# Details of Ideas
-* [Idea 1](#Idea1)
-* [Idea 2](#Idea2)
-* [Idea 3](#Idea3)
-* [Idea 4](#Idea4)
-* [Idea 5](#Idea5)
+# Details for Ideas
 
 <a name="Idea1"/>
 
-## Details of idea 1
+## Details for idea 1
 
-Improve Generic Agent Filter to support regular expressions.
+Support for regular expressions in Generic Agent filters
 
 **Description:**
 
-The Generic Agent does not support regular expressions. 
-in the attribute filter section. Just "wildcards" like * or %.  
-We would like to see an implementation which allows regular. 
-expressions to be used in the text fields of the filter section.   
+The Generic Agent does not support regular expressions in the filter section for attributes, just wildcards like * or %. We would like to see an implementation which allows regular expressions to be used in the text fields of the filter section.   
 
 **Prerequisite:**
-- Perl Knowledge
+- Perl knowledge
+
+**Nice to have:** 
+- Znuny or OTRS knowledge
 
 **Difficulty:**
 - easy
@@ -75,22 +72,19 @@ expressions to be used in the text fields of the filter section.
 
 <a name="Idea2"/>
 
-## Details of idea 2
+## Details for idea 2
 
-Extend Generic Agent filter to support empty values
+Support for empty values in Generic Agent filters
 
 **Description:**
 
-The Generic Agent, which is used to perform maintenance and
-supportive tasks does not support a check for empty values.  
-
-This is based upon the current implementation. Which does check
-for empty fields.  
-
-We would like see a solution, where it is possible to explicitly check for empty values in the filter section.
+The Generic Agent which is used to perform maintenance and supportive tasks does not support a check for empty values in its filters. We would like see a solution where it is possible to explicitly check for empty values in the filter section.
  
 **Prerequisite:**
-- Perl Knowledge
+- Perl knowledge
+
+**Nice to have:** 
+- Znuny or OTRS knowledge
 
 **Difficulty:**
 - medium
@@ -102,20 +96,19 @@ We would like see a solution, where it is possible to explicitly check for empty
 
 <a name="Idea3"/>
 
-## Details of idea 3
+## Details for idea 3
 
-Improve Ticket-Notification to support negations in Ticket-Filter
+Support for negations in conditions for ticket notifications
 
 **Description:**
 
-Users of the Znuny helpdesk have the possibility to create custom notifications.  
-These notifications get triggered by specific conditions. 
-
-We often get the request that a notification should be triggered  
-if a ticket "does not have" a specific value. 
+Users of the Znuny service desk have the possibility to create custom notifications. These notifications get triggered by specific conditions. We often get the request that a notification should be triggered if a ticket "does not have" a specific value. This is currently not possible and should be implemented.
 
 **Prerequisite:**
-- Perl Knowledge
+- Perl knowledge
+
+**Nice to have:** 
+- Znuny or OTRS knowledge
 
 **Difficulty:**
 - easy
@@ -127,24 +120,21 @@ if a ticket "does not have" a specific value.
 
 <a name="Idea4"/>
 
-## Details of idea 4
+## Details for idea 4
 
-Add inline text modules
+Support for inline text modules
 
 **Description:**  
 
-In the Znuny servicedesk we use the CKEditor to create RichText Content
-for Mails, Notes and Replies.  
-We already have an extension which allows us to use TextModules in a separate
-widget.  
-We would like to use this as a base for inline text snippets.  
-The user should be able to type a special keyword followed by "search keywords"
-which then get autocompleted to a text snippet. 
+In the Znuny service desk we use CKEditor to create richtext content for emails, notes and replies. We already have an extension which allows to use text modules in a separate widget. We would like to use this as a base for inline text modules. The user should be able to type a special keyword followed by "search keywords" which then get autocompleted to a text module. 
 
 **Prerequisite:**
-- Perl Knowledge
-- JavaScript Knowledge
-- HTML and CSS Knowledge
+- Perl knowledge
+- JavaScript knowledge
+- HTML and CSS knowledge
+
+**Nice to have:** 
+- Znuny or OTRS knowledge
 
 **Difficulty:**
 - medium
@@ -157,22 +147,20 @@ which then get autocompleted to a text snippet.
 
 <a name="Idea5"/>
 
-## Details of idea 5
+## Details for idea 5
 
-"Send later" for tickets
+Plannable dates for sending emails for tickets
 
 **Description:**  
-In the Znuny servicedesk we send a lot of mails. Sometimes a user would like to  
-send mails at a specific date and time.  
-A user should be able to select a date and time and mark the mail for timed delivery.  
-
+In the Znuny service desk we send a lot of emails. Sometimes a user would like to send an email for a ticket later at a specific date and time. A user should be able to select a date and time and mark the email for timed delivery. The timed delivery is already technically possible in Znuny but not controllable by the user.
 
 **Prerequisite:**
-- Perl Knowledge
-- HTML
+- Perl knowledge
+- JavaScript knowledge
+- HTML knowledge
 
 **Nice to have:** 
-- OTRS Knowledge
+- Znuny or OTRS knowledge
 
 **Difficulty:**
 - medium
