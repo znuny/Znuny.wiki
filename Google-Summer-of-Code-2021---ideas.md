@@ -176,10 +176,11 @@ In the Znuny service desk we send a lot of emails. Sometimes a user would like t
 
 ## Details for idea 6
 
-Improved/up-to-date full-text search for tickets (including attachments), FAQ entries and config items
+Improved/up-to-date full-text search for tickets (including attachments), FAQ entries, and config items
 
 **Description:**  
-TODO
+The existing full-text search covers only a portion of the existing content by creating a very generic search index on the fly.
+A new search should work on all relevant parts of tickets, their attachments, and other objects like FAQ entries. 
 
 **Prerequisite:**
 - Perl knowledge
