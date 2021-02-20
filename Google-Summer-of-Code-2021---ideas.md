@@ -20,9 +20,9 @@ Znuny is a service desk which is based on OTRS 6 ((Community Edition)). It (curr
 
 | # | Title | Description | Link |
 |---|-----|-----|-----|
-|1-1|Support for regular expressions in Generic Agent filters|Implement|[Link](#Idea1-1)|
-|1-2|Support for empty values in Generic Agent filters|Implement|[Link](#Idea1-2)|
-|1-3|Support for negations in conditions for ticket notifications|Implement|[Link](#Idea1-3)|
+|1.1|Support for regular expressions in Generic Agent filters|Implement|[Link](#Idea1-1)|
+|1.2|Support for empty values in Generic Agent filters|Implement|[Link](#Idea1-2)|
+|1.3|Support for negations in conditions for ticket notifications|Implement|[Link](#Idea1-3)|
 |2|Support for inline text modules|Design & Implement|[Link](#Idea2)|
 |3|Plannable dates for sending emails for tickets|Design & Implement|[Link](#Idea3)|
 |4|Improved/up-to-date full-text search for tickets (including attachments), FAQ entries and config items|Design & Implement|[Link](#Idea4)|
