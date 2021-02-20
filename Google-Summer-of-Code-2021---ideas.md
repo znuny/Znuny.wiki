@@ -20,14 +20,14 @@ Znuny is a service desk which is based on OTRS 6 ((Community Edition)). It (curr
 
 | # | Title | Description | Link |
 |---|-----|-----|-----|
-|1|Support for regular expressions in Generic Agent filters|Implement|[Link](#Idea1)|
-|2|Support for empty values in Generic Agent filters|Implement|[Link](#Idea2)|
-|3|Support for negations in conditions for ticket notifications|Implement|[Link](#Idea3)|
-|4|Support for inline text modules|Design & Implement|[Link](#Idea4)|
-|5|Plannable dates for sending emails for tickets|Design & Implement|[Link](#Idea5)|
-|6|Improved/up-to-date full-text search for tickets (including attachments), FAQ entries and config items|Design & Implement|[Link](#Idea6)|
-|7|Refactoring of JavaScript code|Implement|[Link](#Idea7)|
-|8|Add Mojolicious|Design & Implement|[Link](#Idea8)|
+|1-1|Support for regular expressions in Generic Agent filters|Implement|[Link](#Idea1-1)|
+|1-2|Support for empty values in Generic Agent filters|Implement|[Link](#Idea1-2)|
+|1-3|Support for negations in conditions for ticket notifications|Implement|[Link](#Idea1-3)|
+|2|Support for inline text modules|Design & Implement|[Link](#Idea2)|
+|3|Plannable dates for sending emails for tickets|Design & Implement|[Link](#Idea3)|
+|4|Improved/up-to-date full-text search for tickets (including attachments), FAQ entries and config items|Design & Implement|[Link](#Idea4)|
+|5|Refactoring of JavaScript code|Implement|[Link](#Idea5)|
+|6|Add Mojolicious|Design & Implement|[Link](#Idea6)|
 
 **Other ideas?**
 
@@ -48,9 +48,9 @@ Just create an issue and mark it as "Question".
 
 # Details for Ideas
 
-<a name="Idea1"/>
+<a name="Idea1-1"/>
 
-## Details for idea 1
+## Details for idea 1-1
 
 Support for regular expressions in Generic Agent filters
 
@@ -72,9 +72,9 @@ The Generic Agent does not support regular expressions in the filter section for
 - Johannes Nickel [@hanneshal](https://github.com/hanneshal)
 - Jens Pfeifer [@jepf](https://github.com/jepf)
 
-<a name="Idea2"/>
+<a name="Idea1-2"/>
 
-## Details for idea 2
+## Details for idea 1-2
 
 Support for empty values in Generic Agent filters
 
@@ -96,9 +96,9 @@ The Generic Agent which is used to perform maintenance and supportive tasks does
 - Johannes Nickel [@hanneshal](https://github.com/hanneshal)
 - Jens Pfeifer [@jepf](https://github.com/jepf)
 
-<a name="Idea3"/>
+<a name="Idea1-3"/>
 
-## Details for idea 3
+## Details for idea 1-3
 
 Support for negations in conditions for ticket notifications
 
@@ -120,9 +120,9 @@ Users of the Znuny service desk have the possibility to create custom notificati
 - Johannes Nickel [@hanneshal](https://github.com/hanneshal)
 - Jens Pfeifer [@jepf](https://github.com/jepf)
 
-<a name="Idea4"/>
+<a name="Idea2"/>
 
-## Details for idea 4
+## Details for idea 2
 
 Support for inline text modules
 
@@ -147,9 +147,9 @@ In the Znuny service desk we use CKEditor to create richtext content for emails,
 - Johannes Nickel [@hanneshal](https://github.com/hanneshal)
 - Jens Pfeifer [@jepf](https://github.com/jepf)
 
-<a name="Idea5"/>
+<a name="Idea3"/>
 
-## Details for idea 5
+## Details for idea 3
 
 Plannable dates for sending emails for tickets
 
@@ -173,9 +173,9 @@ In the Znuny service desk we send a lot of emails. Sometimes a user would like t
 - Johannes Nickel [@hanneshal](https://github.com/hanneshal)
 - Denny Korsukéwitz [@dennykorsukewitz](https://github.com/dennykorsukewitz)
 
-<a name="Idea6"/>
+<a name="Idea4"/>
 
-## Details for idea 6
+## Details for idea 4
 
 Improved/up-to-date full-text search for tickets (including attachments), FAQ entries, and config items
 
@@ -198,9 +198,9 @@ A new search should work on all relevant parts of tickets, their attachments, an
 - Johannes Nickel [@hanneshal](https://github.com/hanneshal)
 - Denny Korsukéwitz [@dennykorsukewitz](https://github.com/dennykorsukewitz)
 
-<a name="Idea7"/>
+<a name="Idea5"/>
 
-## Details for idea 7
+## Details for idea 5
 
 Refactoring of JavaScript code
 
@@ -225,9 +225,9 @@ The JavaScript code in Znuny is very old and should be brought up to today's sta
 - Jens Pfeifer [@jepf](https://github.com/jepf)
 
 
-<a name="Idea8"/>
+<a name="Idea6"/>
 
-## Details for idea 8
+## Details for idea 6
 
 Add Mojolicious to the znuny stack
 
