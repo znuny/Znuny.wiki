@@ -23,10 +23,11 @@ Znuny is a service desk which is based on OTRS 6 ((Community Edition)). It (curr
 |1|Support for regular expressions in Generic Agent filters|Implement|[Link](#Idea1)|
 |2|Support for empty values in Generic Agent filters|Implement|[Link](#Idea2)|
 |3|Support for negations in conditions for ticket notifications|Implement|[Link](#Idea3)|
-|4|Support for inline text modules|Design & Implement|[Implement](#Idea4)|
-|5|Plannable dates for sending emails for tickets|Design & implement|[Link](#Idea5)|
+|4|Support for inline text modules|Design & Implement|[Link](#Idea4)|
+|5|Plannable dates for sending emails for tickets|Design & Implement|[Link](#Idea5)|
 |6|Improved/up-to-date full-text search for tickets (including attachments), FAQ entries and config items|Design & Implement|[Link](#Idea6)|
 |7|Refactoring of JavaScript code|Implement|[Link](#Idea7)|
+|8|Add Mojolicious|Design & Implement|[Link](#Idea8)|
 
 **Other ideas?**
 
@@ -221,4 +222,43 @@ The JavaScript code in Znuny is very old and should be brought up to today's sta
 
 - Johannes Nickel [@hanneshal](https://github.com/hanneshal)
 - Denny Korsukéwitz [@dennykorsukewitz](https://github.com/dennykorsukewitz)
+- Jens Pfeifer [@jepf](https://github.com/jepf)
+
+
+<a name="Idea8"/>
+
+## Details for idea 8
+
+Add Mojolicious to the znuny stack
+
+**Description:**
+
+We like to add RESTful methods to the Znuny Core, to enable some cool features in the future.   
+This is one of the more challenging tasks. We'd like to start with some smaller Znuny-objects in the  
+admin area to keep it as simple as it can be. 
+
+This tasks is about:
+- design the interface
+- adding Mojolicious
+- Implement three objects (System Adresses, Salutation, Signatures,Queues) 
+-- Add tests
+- Optional: autamate documentation for the RESTful API
+
+
+
+**Prerequisite:**
+- Experience with RESTful services
+- Perl knowledge
+
+**Nice to have:** 
+- Experience with RESTful services
+- Mojolicious experience
+- Znuny or OTRS knowledge
+
+**Difficulty:**
+- medium
+
+**Mentors:**
+
+- Johannes Nickel [@hanneshal](https://github.com/hanneshal)
 - Jens Pfeifer [@jepf](https://github.com/jepf)
