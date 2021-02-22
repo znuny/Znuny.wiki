@@ -58,7 +58,7 @@ Support for regular expressions in Generic Agent filters
 
 The Generic Agent does not support regular expressions in the filter section for attributes, just wildcards like * or %. We would like to see an implementation which allows regular expressions to be used in the text fields of the filter section.   
 
-**Prerequisite:**
+**Prerequisites:**
 - Perl knowledge
 
 **Nice to have:** 
@@ -82,7 +82,7 @@ Support for empty values in Generic Agent filters
 
 The Generic Agent which is used to perform maintenance and supportive tasks does not support a check for empty values in its filters. We would like see a solution where it is possible to explicitly check for empty values in the filter section.
  
-**Prerequisite:**
+**Prerequisites:**
 - Perl knowledge
 
 **Nice to have:** 
@@ -106,7 +106,7 @@ Support for negations in conditions for ticket notifications
 
 Users of the Znuny service desk have the possibility to create custom notifications. These notifications get triggered by specific conditions. We often get the request that a notification should be triggered if a ticket "does not have" a specific value. This is currently not possible and should be implemented.
 
-**Prerequisite:**
+**Prerequisites:**
 - Perl knowledge
 
 **Nice to have:** 
@@ -130,7 +130,7 @@ Support for inline text modules
 
 In the Znuny service desk we use CKEditor to create richtext content for emails, notes and replies. We already have an extension which allows to use text modules in a separate widget. We would like to use this as a base for inline text modules. The user should be able to type a special keyword followed by "search keywords" which then get autocompleted to a text module. 
 
-**Prerequisite:**
+**Prerequisites:**
 - Perl knowledge
 - JavaScript knowledge
 - HTML and CSS knowledge
@@ -156,7 +156,7 @@ Plannable dates for sending emails for tickets
 **Description:**  
 In the Znuny service desk we send a lot of emails. Sometimes a user would like to send an email for a ticket later at a specific date and time. A user should be able to select a date and time and mark the email for timed delivery. The timed delivery is already technically possible in Znuny but not controllable by the user.
 
-**Prerequisite:**
+**Prerequisites:**
 - Perl knowledge
 - JavaScript knowledge
 - HTML knowledge
@@ -183,7 +183,7 @@ Improved/up-to-date full-text search for tickets (including attachments), FAQ en
 The existing full-text search covers only a portion of the existing content by creating a very generic search index on the fly.
 A new search should work on all relevant parts of tickets, their attachments, and other objects like FAQ entries. 
 
-**Prerequisite:**
+**Prerequisites:**
 - Perl knowledge
 
 **Nice to have:** 
@@ -208,7 +208,7 @@ Refactoring of JavaScript code
 
 The JavaScript code in Znuny is very old and should be brought up to today's standards. Znuny uses its own JavaScript "framework", so keep in mind that a refactoring might not be possible by integrating a popular JavaScript framework or library. Also, function names and signatures must stay the same because there are many third-party packages which use the existing JavaScript code.
 
-**Prerequisite:**
+**Prerequisites:**
 - JavaScript knowledge
 - HTML knowledge
 
@@ -229,31 +229,26 @@ The JavaScript code in Znuny is very old and should be brought up to today's sta
 
 ## Details for idea 6
 
-Add Mojolicious to the znuny stack
+Add Mojolicious to the Znuny stack
 
 **Description:**
 
-We like to add RESTful methods to the Znuny Core, to enable some cool features in the future.   
-This is one of the more challenging tasks. We'd like to start with some smaller Znuny-objects in the  
-admin area to keep it as simple as it can be. 
+We like to add RESTful methods to the Znuny core to enable some cool features in the future. This is one of the more challenging tasks. We'd like to start with some smaller Znuny objects in the admin area to keep it as simple as it can be. 
 
 This tasks is about:
-- design the interface
-- adding Mojolicious
-- Implement three objects (System Adresses, Salutation, Signatures,Queues) 
--- Add tests
-- Optional: autamate documentation for the RESTful API
+- Designing the interface
+- Adding Mojolicious
+- Implementing Mojolicious/REST for a few existing Znuny objects (system adresses, salutations, signatures, queues) 
+-- Adding tests
+- Optional: automating documentation for the RESTful API
 
-
-
-**Prerequisite:**
-- Experience with RESTful services
+**Prerequisites:**
 - Perl knowledge
+- Experience with RESTful services
+- Znuny or OTRS knowledge
 
 **Nice to have:** 
-- Experience with RESTful services
 - Mojolicious experience
-- Znuny or OTRS knowledge
 
 **Difficulty:**
 - medium
